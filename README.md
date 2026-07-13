@@ -1,4 +1,4 @@
-# nhom2_quanlythietbichothue
+# HUONG DAN KET NOI
 
 Kiem tra dia chi ket noi tai // lib/utils/constants.dart
 
