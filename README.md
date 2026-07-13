@@ -1,17 +1,15 @@
 # nhom2_quanlythietbichothue
 
-A new Flutter project.
+Kiem tra dia chi ket noi tai // lib/utils/constants.dart
 
-## Getting Started
+class ApiConstants {
 
-This project is a starting point for a Flutter application.
+  // Đổi IP và port theo máy của bạn
+  
+  //static const String baseUrl = 'http://localhost:7185/api';
+  
+  static const String baseUrl = 'http://192.56.5.101:5047/api';
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+  //static const String baseUrl = 'http://10.0.2.2:5047/api';
+  
+}
